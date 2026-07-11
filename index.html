@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Sebuah surat permintaan maaf yang dibuat dengan sepenuh hati." />
+<title>untuk perinsess i</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Background layers -->
+<div class="bg-gradient"></div>
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="blob blob-3"></div>
+<div class="particles" id="particles"></div>
+<div class="floating-hearts" id="floatingHearts"></div>
+
+<!-- Cursor sparkle canvas layer -->
+<div class="cursor-layer" id="cursorLayer"></div>
+
+<!-- LOADING SCREEN -->
+<section class="screen loading-screen active" id="loadingScreen">
+  <div class="loader-heart">❤</div>
+  <h2 class="loader-text">Preparing Something Special For You...</h2>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+  <div class="loader-sparkles"></div>
+</section>
+
+<!-- HALAMAN 1 -->
+<section class="screen" id="screen1">
+  <div class="glass-card fade-in-up">
+    <div class="big-heart">🤍</div>
+    <h1 class="title-serif" id="heroTitle"></h1>
+    <p class="subtitle" id="heroSubtitle"></p>
+    <button class="btn-primary ripple" id="openLetterBtn"></button>
+  </div>
+</section>
+
+<!-- HALAMAN 2 - Pertanyaan -->
+<section class="screen" id="screen2">
+  <div class="glass-card ask-card" id="askCard">
+    <h1 class="title-serif" id="askTitle"></h1>
+    <p class="subtitle">jawaban u sangat berarti untuk i 🫰🏿</p>
+    <div class="btn-row">
+      <button class="btn-primary ripple" id="yesBtn"></button>
+      <button class="btn-ghost" id="noBtn"></button>
+    </div>
+  </div>
+</section>
+
+<!-- HALAMAN 3 - Surat -->
+<section class="screen" id="screen3">
+  <div class="glass-card letter-card">
+    <div class="photo-wrap">
+      <div class="photo-glow"></div>
+      <img id="photo" alt="Untuk kamu" />
+      <span class="deco-heart deco-h1">❤</span>
+      <span class="deco-heart deco-h2">✨</span>
+      <span class="deco-heart deco-h3">🌸</span>
+    </div>
+    <h2 class="title-serif letter-title" id="letterTitle"></h2>
+    <div class="letter-body" id="letterBody"></div>
+
+    <button class="music-icon" id="musicIcon" aria-label="Play music">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3z"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- MUSIC PLAYER POPUP -->
+<div class="music-overlay" id="musicOverlay">
+  <div class="music-popup" id="musicPopup">
+    <button class="close-btn" id="closeMusic">×</button>
+    <img id="musicCover" class="music-cover" alt="cover" />
+    <h3 id="musicTitle" class="music-title"></h3>
+    <p id="musicArtist" class="music-artist"></p>
+    <div class="music-progress">
+      <span id="curTime">0:00</span>
+      <div class="prog-track" id="progTrack"><div class="prog-fill" id="progFill"></div></div>
+      <span id="durTime">0:00</span>
+    </div>
+    <div class="music-controls">
+      <button id="prevBtn">⏮</button>
+      <button id="playBtn" class="play-big">▶</button>
+      <button id="nextBtn">⏭</button>
+    </div>
+    <div class="volume-row">
+      <span>🔈</span>
+      <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8"/>
+      <span>🔊</span>
+    </div>
+    <audio id="audio"></audio>
+  </div>
+</div>
+
+<!-- HALAMAN ENDING - Peluk -->
+<section class="screen" id="screen4">
+  <div class="glass-card hug-card">
+    <h1 class="title-serif" id="hugTitle"></h1>
+    <div class="hug-illustration">
+      <div class="hug-person hug-left">👦🏿</div>
+      <div class="hug-heart">🤍</div>
+      <div class="hug-person hug-right">👩🏼</div>
+    </div>
+    <p class="subtitle" id="hugText"></p>
+    <button class="btn-primary ripple" id="hugBtn"></button>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="screen" id="screen5">
+  <div class="final-content">
+    <div class="final-heart">🤍</div>
+    <h1 class="title-serif final-text" id="finalText"></h1>
+  </div>
+</section>
+
+<script src="setting.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
